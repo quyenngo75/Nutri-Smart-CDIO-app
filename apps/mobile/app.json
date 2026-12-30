@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "NutriSmart",
+    "slug": "nutrismart",
+    "version": "1.0.0",
+    "android": {
+      "package": "app.nutrismart.mobile"
+    }
+  }
+}
